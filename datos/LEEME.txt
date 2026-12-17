@@ -1,0 +1,18 @@
+ZONA DE PRUEBAS DEL PROYECTO «ESTACIONES METEOROLÓGICAS»
+
+El programa solo trabaja dentro de esta carpeta datos/. No hay que mover ni renombrar nada.
+
+estaciones/2025/  y  estaciones/2026/
+    Un CSV por estación y año, con un registro por hora (8760 por fichero).
+    Cabecera: idEstacion;localidad;fecha;hora;temperatura;humedad;presion;velocidadViento;direccionViento
+    Fecha en formato AAAA-MM-DD, decimales con punto, codificación UTF-8.
+    Estaciones: EST-OVI-01 (Oviedo), EST-GIJ-01 y EST-GIJ-02 (Gijón), EST-AVI-01 (Avilés), EST-PAJ-01 (Pajares).
+otros/
+    manzanas.csv es un CSV, pero NO de estaciones: el programa debe descartarlo por su cabecera.
+    notas.txt, un texto cualquiera.
+fotos/, videos/
+    Ficheros falsos (solo texto) para probar los filtros de imágenes y vídeos.
+informes/
+    Aquí escribe el programa resumen.csv.
+
+Los datos son simulados.

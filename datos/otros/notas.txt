@@ -1,0 +1,3 @@
+Notas de la campaña de medición
+- Las estaciones de Gijón son dos: EST-GIJ-01 (puerto) y EST-GIJ-02 (Cerillero).
+- La estación de Pajares está en el puerto de montaña: más frío, más viento.
